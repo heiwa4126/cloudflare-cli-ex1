@@ -54,3 +54,9 @@ bun update --latest
 ```
 
 pnpm だと若干違うかも
+
+## 削除
+
+```sh
+cf workers delete
+```
