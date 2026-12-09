@@ -59,4 +59,7 @@ pnpm だと若干違うかも
 
 ```sh
 cf workers delete
+
+# おまけ
+cf auth logout
 ```
