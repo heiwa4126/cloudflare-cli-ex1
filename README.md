@@ -23,6 +23,7 @@ vp check --fix  # まちがってない
 vp dev  # http://localhost:5173/ で "Hello World!"
 vp test
 
-
-
+# デプロイ
+cf auth login
+cf deploy
 ```
