@@ -17,7 +17,7 @@ vp check --fix  # まちがってない
 ## README.md などを追加
 ```
 
-なんか vp(vite+) 1.4 が node_modules/ に入るのがイヤ。
+なんか vp(vite+) 1.4 が node_modules/に入るのがイヤ。
 
 ## 実行
 
@@ -30,11 +30,27 @@ cf auth login
 cf deploy
 ```
 
-## メンテ
+## preview版デプロイ
 
 ```sh
+git switch -c dev
+cf previews deploy
+# https://{ブランチ名}-....workers.dev/ にデプロイされる
+```
+
+**TODO:**
+うっかり`cf deploy`してしまわないようなガードを探す。
+
+## メンテ
+
+vp が古い件
+
+```sh
+cf update # `cf self-update` and `bun update`
 vp update
 bun audit
 bun update
 bun update --latest
 ```
+
+pnpm だと若干違うかも
