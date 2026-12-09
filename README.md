@@ -17,6 +17,8 @@ vp check --fix  # まちがってない
 ## README.md などを追加
 ```
 
+なんか vp(vite+) 1.4 が node_modules/ に入るのがイヤ。
+
 ## 実行
 
 ```sh
@@ -26,4 +28,13 @@ vp test
 # デプロイ
 cf auth login
 cf deploy
+```
+
+## メンテ
+
+```sh
+vp update
+bun audit
+bun update
+bun update --latest
 ```
