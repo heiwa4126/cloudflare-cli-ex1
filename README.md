@@ -63,3 +63,12 @@ cf workers delete
 # おまけ
 cf auth logout
 ```
+
+## メモ
+
+(2026-12)
+別の Cloudflare Works プロジェクトで migration も試したんだけど、
+migrate 後 build できなくなったりして、まだまだな感じ
+(お客様ノリですいません)。
+
+Vite+ も最初はこんな感じだったので、今後に期待。
